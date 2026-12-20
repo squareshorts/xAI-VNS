@@ -1,0 +1,9 @@
+.venv/
+runtime/
+work/
+assets/
+*.edf
+*.zip
+*.npy
+*.npz
+__pycache__/

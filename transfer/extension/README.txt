@@ -1,0 +1,10 @@
+EEG follow-up for the original b8ae4c36640d run
+Extract the extension directory inside C:\EEG. Run the existing .venv Python on extension\run_extra.py from that folder. No network or package installation. Preserve work and assets. One instance only. Restart with the same command. New files go to work/extra_<script hash>. Existing model and feature checkpoints are read only. Progress appends to work/progress.log. Errors go to work/extra_error.log. Return EEG_extra_results.zip after COMPLETE.
+
+F uses the original five cases and the exact E representation. A through D come from the original run for split 0. Compare F vs B and E vs D on the same external recordings. (E-D)-(F-B) estimates the difference in normalization effects. CHB18 has different training counts and calibration designs for five-case versus expanded models.
+
+Hybrid takes the larger of E and causal LL, each divided by its own development threshold at 2/h. This gives a common score before two-window persistence. Consecutive windows may qualify via different branches. The combined threshold is recalibrated from development predictions for each budget. No external labels drive calibration. The hybrid is exploratory because the Siena overlap motivated it.
+
+Split 0 reproduces the previous groups. Splits 1-5 randomly permute the 23 participants, keeping chb01 and chb21 together, with seeds 20261221 through 20261225. C,D,E,LL and Hybrid use nested grouped source validation in every partition. Five-case leave-one-out has only one distinct grouping. External assessment uses the original grouping for source calibration. Each unique training fold has a separate checkpoint. Existing full fits and E fold models are reused.
+
+See primary.csv, summary.csv and paired.csv. Paired intervals condition on each partition and fitted model. Do not pool repeats as independent subjects. The same external data remain exploratory. Models from repeated fits stay local for speed. Outputs contain the F full model, thresholds, groups, file and event summaries and starts. The original study files remain necessary.

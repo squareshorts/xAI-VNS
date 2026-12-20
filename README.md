@@ -1,5 +1,11 @@
 # xAI-VNS
 
+## EEG transfer study
+
+See [transfer](transfer/) for the v1.3.0 analysis code, aggregate results and independent validation plan. For the original VNS authorization analysis use [v1.2.0](https://doi.org/10.5281/zenodo.22849836).
+
+## Original authorization study
+
 Reproducible analysis accompanying the manuscript **“Burden-Constrained Policy-Layer Authorization for Simulated EEG-Guided Adaptive Vagus Nerve Stimulation.”**
 
 This repository evaluates how calibrated EEG model scores are converted into **simulated VNS authorization decisions**. The analysis separates model discrimination from operational policy behavior, including temporal persistence, attribution overlap, false authorization-cluster burden, event timing, and temporal-rule comparisons.

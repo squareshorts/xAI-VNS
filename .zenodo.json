@@ -1,12 +1,19 @@
 {
-  "title": "xAI-VNS: Burden-Constrained Policy-Layer Authorization for Simulated EEG-Guided Adaptive Vagus Nerve Stimulation",
+  "title": "xAI-VNS: EEG seizure detection, amplitude normalization and decision policies",
   "upload_type": "software",
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "creators": [
-    {"name": "Cescon, Suzana", "affiliation": "Federal University of Para"},
-    {"name": "Pereira, Antonio", "affiliation": "Federal University of Para", "orcid": "0000-0002-0808-1058"}
+    {
+      "name": "Cescon, Suzana",
+      "affiliation": "Federal University of Para"
+    },
+    {
+      "name": "Pereira, Antonio",
+      "affiliation": "Federal University of Para",
+      "orcid": "0000-0002-0808-1058"
+    }
   ],
-  "description": "Final resubmission analysis accompanying the manuscript on simulated EEG-guided VNS policy-layer authorization. Version v1.2.0 retains the complete 175-EDF evaluation, adds a causal decision-time sensitivity showing that the principal false-cluster endpoint is unchanged under window-end truth assignment, and adds an EDF-level chb05 diagnostic showing that the high held-out burden is distributed across recordings rather than driven by a single anomalous EDF. The release includes derived inputs, fitted models, predictions, policy/event outputs, targeted robustness outputs, tests, final figures, compiled manuscript and reviewer response, and LaTeX sources. Raw CHB-MIT EEG is not redistributed.",
+  "description": "Adds a separate cross-dataset EEG study to the original simulated VNS authorization software. Includes feature extraction, grouped validation, source calibration, hybrid scoring and aggregate results for six participant partitions. The accompanying study supplement supplies input caches and detailed records. No raw EEG is included.",
   "keywords": [
     "EEG",
     "epilepsy",
@@ -16,9 +23,15 @@
     "explainable artificial intelligence",
     "probability calibration",
     "seizure-responsive authorization",
-    "CHB-MIT"
+    "CHB-MIT",
+    "seizure detection",
+    "amplitude normalization"
   ],
   "related_identifiers": [
-    {"identifier": "10.13026/C2K01R", "relation": "isDerivedFrom", "scheme": "doi"}
+    {
+      "identifier": "10.13026/C2K01R",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
   ]
 }

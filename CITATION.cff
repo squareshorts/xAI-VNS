@@ -1,10 +1,8 @@
 cff-version: 1.2.0
-title: "xAI-VNS: Burden-Constrained Policy-Layer Authorization for Simulated EEG-Guided Adaptive Vagus Nerve Stimulation"
+title: "xAI-VNS: EEG seizure detection, amplitude normalization and decision policies"
 message: "Please cite the version-specific Zenodo DOI associated with the release used."
 type: software
-version: 1.2.0
-date-released: 2026-09-19
-doi: "10.5281/zenodo.22849836"
+version: 1.3.0
 authors:
   - family-names: Cescon
     given-names: Suzana
